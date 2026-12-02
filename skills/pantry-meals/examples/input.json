@@ -1,0 +1,19 @@
+{
+  "pantry": [
+    "rice",
+    "egg"
+  ],
+  "shop": [
+    "onion"
+  ],
+  "meals": [
+    {
+      "name": "rice bowl",
+      "ingredients": [
+        "rice",
+        "egg",
+        "onion"
+      ]
+    }
+  ]
+}
